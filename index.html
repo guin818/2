@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <!-- 모바일 환경 최적화 메타 태그 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dark Mode Music Player</title>
+    
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+
+        .player-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(15px);
+            padding: 30px;
+            border-radius: 25px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+            text-align: center;
+            /* 모바일에서 너비가 꽉 차지 않도록 최대 너비 설정 */
+            width: 90%;
+            max-width: 320px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        h2 {
+            color: #ffffff;
+            margin-bottom: 5px;
+            font-size: 1.2em;
+            font-weight: 400;
+        }
+
+        p {
+            color: #a0a0a0;
+            margin-bottom: 25px;
+            font-size: 0.8em;
+        }
+
+        /* 모바일 터치를 고려한 오디오 컨트롤 */
+        audio {
+            width: 100%;
+            filter: invert(1) hue-rotate(180deg) brightness(1.5);
+            height: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="player-card">
+        <h2>마인크래프트 노래</h2>
+        
+        <audio controls>
+            <source src="11.mp3" type="audio/mpeg">
+            브라우저가 오디오 태그를 지원하지 않습니다.
+        </audio>
+    </div>
+
+</body>
+</html>
